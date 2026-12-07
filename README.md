@@ -9,7 +9,15 @@ www.laboratoruldesosete.ro
 <br>
 www.superblana.ro
 <br>
+www.nuvolia.ro
+<br>
 www.contabilsmart.ro
+<br>
+www.cullinantherapeutics.com
+<br>
+www.williamhaines.com
+<br>
+www.maryryangallery.com
 <br>
 www.bauerfeind.ro
 <br>
@@ -31,8 +39,6 @@ www.petrecerelacurte.ro
 <br>
 www.vascularconcept.ro
 <br>
-www.pizza-delir.ro
-<br>
 www.industrial-trading.ro
 <br>
 www.inchirieriautocva.ro
@@ -42,8 +48,6 @@ www.zilelepediatrieiclujene.ro
 www.larisarusu.ro
 <br>
 www.spitcocluj.ro
-<br>
-www.gtechromania.ro
 <br>
 www.tuincentru.ro
 
